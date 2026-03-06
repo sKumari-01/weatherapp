@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modern Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="clouds"></div>
+
+<div class="app">
+
+<h1>🌤 Weather App</h1>
+
+<div class="search">
+
+<input type="text" id="cityInput" placeholder="Search city...">
+
+<button onclick="searchWeather()">Search</button>
+
+</div>
+
+<div class="weather-card">
+
+<h2 id="city">Patna</h2>
+
+<div class="sun"></div>
+
+<p class="temp" id="temp">32°C</p>
+
+<div class="info">
+
+<p>Humidity: <span id="humidity">60%</span></p>
+
+<p>Wind: <span id="wind">10 km/h</span></p>
+
+</div>
+
+</div>
+
+<h3>7 Day Forecast</h3>
+
+<div class="forecast">
+
+<div class="card">Mon ☀️<p>30° / 22°</p></div>
+<div class="card">Tue ☁️<p>28° / 21°</p></div>
+<div class="card">Wed 🌧<p>26° / 20°</p></div>
+<div class="card">Thu ☀️<p>31° / 23°</p></div>
+<div class="card">Fri ☁️<p>29° / 22°</p></div>
+<div class="card">Sat 🌧<p>27° / 20°</p></div>
+<div class="card">Sun ☀️<p>32° / 24°</p></div>
+
+</div>
+
+<button class="dark-toggle" onclick="toggleDark()">Dark Mode</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
